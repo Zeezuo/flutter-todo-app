@@ -18,6 +18,12 @@
   <img src="https://img.shields.io/github/languages/top/zeeshansheikh-dev/flutter-todo-app?style=flat-square"/>
 </p>
 
+<p align="center">
+  <a href="https://github.com/zeeshansheikh-dev/flutter-todo-app/releases/latest/download/app-release.apk">
+    <img src="https://img.shields.io/badge/Download_APK-v1.0.0-2EA44F?style=for-the-badge&logo=android&logoColor=white"/>
+  </a>
+</p>
+
 ---
 
 ## Project Overview
